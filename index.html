@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LRU Cache Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>LRU Cache Simulator</h1>
+    <p class="subtitle">Least Recently Used Cache Visualization</p>
+
+    <div class="row">
+        <input id="capacityInput" type="number" placeholder="Cache Capacity">
+        <button class="btn primary" onclick="setCapacity()">Set</button>
+        <button class="btn danger" onclick="reset()">Reset</button>
+    </div>
+
+    <div class="row">
+        <input id="keyInput" placeholder="Key">
+        <input id="valueInput" placeholder="Value">
+    </div>
+
+    <div class="row">
+        <button class="btn success" onclick="put()">PUT</button>
+        <button class="btn info" onclick="get()">GET</button>
+    </div>
+
+    <div class="stats">
+        <span>Hits: <b id="hits">0</b></span>
+        <span>Misses: <b id="misses">0</b></span>
+    </div>
+
+    <div id="message" class="message"></div>
+
+    <h3>Cache Memory (MRU → LRU)</h3>
+    <div id="cache" class="cache-column"></div>
+</div>
+
+<script src="lru.js"></script>
+</body>
+</html>

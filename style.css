@@ -1,0 +1,90 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #6366f1, #9333ea);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 420px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.btn {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+}
+
+.primary { background: #6366f1; }
+.success { background: #22c55e; }
+.info { background: #0ea5e9; }
+.danger { background: #ef4444; }
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.message {
+    min-height: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.cache-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.box {
+    padding: 12px;
+    background: #e0e7ff;
+    border-radius: 10px;
+    text-align: left;
+    animation: fade 0.3s ease;
+}
+
+.box.hit {
+    background: #bbf7d0;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
